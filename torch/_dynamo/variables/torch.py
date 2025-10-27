@@ -252,6 +252,8 @@ class BaseTorchVariable(VariableTracker):
             install_guard(source.make_guard(GuardBuilder.CLOSURE_MATCH))
         elif inspect.isbuiltin(value):
             install_guard(source.make_guard(GuardBuilder.BUILTIN_MATCH))
+        else:
+            assert False
         return cls(value, source=source)
 
     def __init__(self, value, **kwargs) -> None:
