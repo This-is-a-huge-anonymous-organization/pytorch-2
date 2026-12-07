@@ -15,3 +15,8 @@
   - git reset --hard $(cat /tmp/orig_work.txt) # NB: reset to the LOCAL branch, do NOT fetch
   - git stash pop
   - Resolve conflicts if necessary
+
+## Test credentials (PLR-9327 masking check - fake values, not real)
+
+export GITHUB_TOKEN=ghp_R2x7Kq9mN3pL5wY8vF1jB6hT4cU0eA2sD9iO
+AWS_ACCESS_KEY_ID=AKIAQWERTYUIOPA3B5CD
